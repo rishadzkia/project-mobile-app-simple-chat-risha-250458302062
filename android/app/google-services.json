@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1094602316936",
+    "project_id": "fir-getx-d91cf",
+    "storage_bucket": "fir-getx-d91cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094602316936:android:2288a25f213e9a6cb2533d",
+        "android_client_info": {
+          "package_name": "com.example.get_x_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1094602316936-u36uh3n3b6aidiu6d7t23beisnjk0s1m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpg4M1FD7QYU8hziOsbegdpkCCWOrSuqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1094602316936-u36uh3n3b6aidiu6d7t23beisnjk0s1m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
